@@ -6,7 +6,7 @@
 
 - Candidate workspace overview, opportunity discovery, application tracker, interview entry point, community preview, market signals methodology, and profile/visibility controls.
 - Responsive navigation, role search, client-side opportunity filters, save interactions, and a sample career conversation flow.
-- A GitHub Actions workflow that publishes this static frontend to GitHub Pages.
+- A production deployment on Vercel.
 
 The candidate, employer, and company records shown in this preview are illustrative. The roles are not live vacancies. The career conversation uses sample prompts only; no AI service is connected and answers are not saved. Profile editing, account login, applications, employer verification, messaging, and visibility controls require the backend and authentication milestones. The market signals view intentionally shows no layoff figures because no source-verified data is connected.
 
@@ -14,13 +14,11 @@ The candidate, employer, and company records shown in this preview are illustrat
 
 Open `index.html` in a browser, or serve this directory with any static file server. No build step or package install is needed.
 
-## Publish with GitHub Pages
+## Deploy to Vercel
 
-1. Push the contents of this directory to a repository where you have write access.
-2. In repository **Settings → Pages → Build and deployment**, choose **GitHub Actions**.
-3. Push to `main`. The workflow in `.github/workflows/pages.yml` publishes the site and reports the URL in the Actions run summary.
+The live preview is at [outputs-green-iota.vercel.app](https://outputs-green-iota.vercel.app). To deploy an update, run `vercel --prod` from this directory after authenticating with the Vercel CLI. The current Vercel project is not connected to Git for automatic deployments.
 
-The source is in [RAUNAKVARMA/Talentbridge](https://github.com/RAUNAKVARMA/Talentbridge). Pages activation still needs the repository setting above: the connected GitHub integration cannot change repository Pages settings.
+The source is in [RAUNAKVARMA/Talentbridge](https://github.com/RAUNAKVARMA/Talentbridge).
 
 ## Production architecture still required
 
