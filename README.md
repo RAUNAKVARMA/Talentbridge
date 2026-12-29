@@ -1,6 +1,6 @@
 # TalentBridge
 
-**Where careers restart.** This repository is Milestone 1: a responsive, interactive frontend preview for the TalentBridge product brief.
+**Where careers restart.** TalentBridge supports students and recent graduates entering the workforce, as well as professionals navigating layoffs or other career transitions. This repository is Milestone 1: a responsive, interactive frontend preview.
 
 ## What is in this milestone
 
@@ -8,7 +8,11 @@
 - Responsive navigation, role search, client-side opportunity filters, save interactions, and a sample career conversation flow.
 - A production deployment on Vercel.
 
-The candidate, employer, and company records shown in this preview are illustrative. The roles are not live vacancies. The career conversation uses sample prompts only; no AI service is connected and answers are not saved. Profile editing, account login, applications, employer verification, messaging, and visibility controls require the backend and authentication milestones. The market signals view intentionally shows no layoff figures because no source-verified data is connected.
+The candidate, employer, and company records shown in this preview are illustrative. The roles are not live vacancies. The career interview is designed as an open-ended, adaptive conversation, never a multiple-choice quiz. This preview demonstrates the conversation UI only: no AI service is connected and answers are not sent or saved. Profile editing, account login, applications, employer verification, messaging, and visibility controls require the backend and authentication milestones. The market signals view intentionally shows no layoff figures because no source-verified data is connected.
+
+## Interview product recommendation
+
+Build a TalentBridge-owned conversation and teleprompter interface, backed by an AI interview API behind a server-side adapter. This keeps consent, saved profile fields, human review, and candidate approval under TalentBridge control while allowing the AI provider to change. Let the AI ask one open-ended question at a time, react to the candidate’s answer, and choose a useful follow-up instead of advancing through a fixed questionnaire. Offer text and speech, pause/resume, skip, corrections, and review before profile submission. A third-party interview API is a reasonable faster pilot if it supports conversational follow-ups, exportable structured data, clear retention controls, and candidate consent.
 
 ## Run locally
 
