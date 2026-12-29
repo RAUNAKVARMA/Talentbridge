@@ -20,7 +20,7 @@ Open `index.html` in a browser, or serve this directory with any static file ser
 2. In repository **Settings → Pages → Build and deployment**, choose **GitHub Actions**.
 3. Push to `main`. The workflow in `.github/workflows/pages.yml` publishes the site and reports the URL in the Actions run summary.
 
-The source is in [RAUNAKVARMA/Talentbridge](https://github.com/RAUNAKVARMA/Talentbridge). To make the site public, open repository **Settings → Pages → Build and deployment**, choose **GitHub Actions**, then rerun the workflow. The connected GitHub integration cannot change repository Pages settings.
+The source is in [RAUNAKVARMA/Talentbridge](https://github.com/RAUNAKVARMA/Talentbridge). Pages activation still needs the repository setting above: the connected GitHub integration cannot change repository Pages settings.
 
 ## Production architecture still required
 
