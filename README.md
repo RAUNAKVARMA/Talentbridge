@@ -24,6 +24,18 @@ The live preview is at [talentbridge-careers-pi.vercel.app](https://talentbridge
 
 The source is in [RAUNAKVARMA/Talentbridge](https://github.com/RAUNAKVARMA/Talentbridge).
 
+## Google sign-in and private profile storage
+
+The UI uses Google OAuth through Supabase Auth. After sign-in, a candidate can save a small profile snapshot to `public.candidate_profiles`; row-level security restricts each account to its own row. Google sign-in requests identity/profile/email only. It does not read a Gmail inbox. No service-role key belongs in the browser or Vercel frontend environment.
+
+To activate it:
+
+1. Create a Supabase project and run `supabase/migrations/202612290001_candidate_profiles.sql` in its SQL editor.
+2. In Supabase Auth providers, enable Google and enter the Google OAuth client ID and client secret. In Google Cloud OAuth settings, add Supabase’s displayed callback URL. Set the Supabase site URL to `https://talentbridge-careers-pi.vercel.app` and allow that URL as a redirect.
+3. Add `SUPABASE_URL` and `SUPABASE_PUBLISHABLE_KEY` as Vercel project environment variables. A legacy `SUPABASE_ANON_KEY` is also accepted. Redeploy with `vercel --prod`.
+
+Until those settings are supplied, the sign-in button reports that authentication is not configured; it does not fake a login or store profile details.
+
 ## Production architecture still required
 
 This frontend preview is not the production platform described in the brief. Production work remains: Next.js and TypeScript application, FastAPI REST API, PostgreSQL schema and migrations, secure authentication and role checks, private resume storage, consent and audit records, employer verification, candidate-controlled introductions, real AI interview and extraction with validated output, explainable configurable matching, recruiter and placement workflows, moderated community, and verified layoff data. The production frontend should deploy to Vercel; API and managed PostgreSQL need separate hosting. Configure service credentials as server-side environment variables only.
