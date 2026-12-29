@@ -20,7 +20,7 @@ Open `index.html` in a browser, or serve this directory with any static file ser
 
 ## Deploy to Vercel
 
-The live preview is at [talentbridge-careers.vercel.app](https://talentbridge-careers.vercel.app). To deploy an update, run `vercel --prod` from this directory after authenticating with the Vercel CLI. The current Vercel project is not connected to Git for automatic deployments.
+The live preview is at [talentbridge-careers-pi.vercel.app](https://talentbridge-careers-pi.vercel.app). To deploy an update, run `vercel --prod` from this directory after authenticating with the Vercel CLI. The current Vercel project is not connected to Git for automatic deployments.
 
 The source is in [RAUNAKVARMA/Talentbridge](https://github.com/RAUNAKVARMA/Talentbridge).
 
