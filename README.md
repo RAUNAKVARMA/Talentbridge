@@ -4,6 +4,8 @@
 
 ## What is in this milestone
 
+- Premium public landing page with the navy, royal-blue, and turquoise brand system, responsive navigation, candidate and employer sections, promise, journey, trust principles, and clear demo disclosures.
+- Neutral workspace greeting before sign-in; after Google sign-in, the dashboard greets the person with the name from their Google profile.
 - Candidate workspace overview, opportunity discovery, application tracker, interview entry point, community preview, market signals methodology, and profile/visibility controls.
 - Responsive navigation, role search, client-side opportunity filters, save interactions, and a sample career conversation flow.
 - A production deployment on Vercel.
